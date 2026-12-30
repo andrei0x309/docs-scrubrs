@@ -1,0 +1,43 @@
+---
+title: ScrubRS
+description: A lightweight Windows file and folder shredder with a desktop interface and command-line mode.
+template: splash
+hero:
+  tagline: Shred files and folders on Windows, your way.
+  image:
+    file: ../../assets/scrubrs-icon.webp
+  actions:
+    - text: Get started
+      link: /docs
+      icon: right-arrow
+    - text: Watch demo
+      link: /docs/demo
+    - text: See screenshots
+      link: /docs/screenshots
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import GitHubReleasesButton from '../../components/GitHubReleasesButton.svelte';
+
+<GitHubReleasesButton />
+
+## A simple tool for permanent deletion
+
+ScrubRS is a Windows file and folder shredder built in Rust. Queue items in the desktop app, use the Explorer context menu, or work from the command line.
+
+<CardGrid stagger>
+  <Card title="Choose an overwrite mode" icon="setting">
+    Pick a one-, two-, or three-pass algorithm for your files.
+  </Card>
+  <Card title="Made for Windows" icon="open-book">
+    Use the desktop queue, Recycle Bin integration, or Explorer right-click menu.
+  </Card>
+  <Card title="SSD-aware" icon="information">
+    Optional SSD detection reduces unnecessary multi-pass writes and uses NTFS TRIM.
+  </Card>
+  <Card title="GUI or command line" icon="terminal">
+    Use the graphical interface or run a scrub from your terminal.
+  </Card>
+</CardGrid>
+
+**Scrubbing is irreversible.** Storage devices, snapshots, backups, and filesystem behavior can prevent overwriting from removing every copy. See [safety and limitations](/docs/privacy) before you start.

@@ -1,0 +1,25 @@
+---
+title: Demo
+description: Watch ScrubRS in action.
+sidebar:
+  label: Demo
+  order: 4
+---
+import { YouTube } from '@astro-community/astro-embed-youtube';
+
+export const youtubeDemoUrl = '';
+
+## Watch ScrubRS in action
+
+{youtubeDemoUrl ? (
+  <YouTube id={youtubeDemoUrl} />
+) : (
+  <video controls preload="metadata" style={{ maxWidth: '100%', height: 'auto' }}>
+    <source src="https://github.com/user-attachments/assets/e8fdf51a-a1f7-4184-a914-5b427ca1c1a9" type="video/mp4" />
+    Your browser does not support embedded video.
+  </video>
+)}
+
+[Open the demo on GitHub](https://github.com/user-attachments/assets/e8fdf51a-a1f7-4184-a914-5b427ca1c1a9)
+
+The demo shows ScrubRS in use. The interface may differ from the latest release. See [Getting Started](/docs) for current instructions.
