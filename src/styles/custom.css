@@ -9,3 +9,13 @@
   --sl-color-accent: #b93b0b;
   --sl-color-accent-high: #57200c;
 }
+
+.hero {
+  padding-bottom: 0;
+  padding-top: 1rem;
+}
+
+.hero .hero-html img {
+  width: 100%;
+  height: auto;
+}

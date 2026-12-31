@@ -17,14 +17,14 @@ export default defineConfig({
                 tag: 'meta',
                 attrs: {
                     property: 'og:image',
-                    content: 'https://scrubrs.flashsoft.eu/images/open-graph/scrubrs-icon.webp',
+                    content: 'https://scrubrs.flashsoft.eu/images/open-graph/open-graph-banner.webp',
                 },
             },
             {
                 tag: 'meta',
                 attrs: {
                     name: 'twitter:image',
-                    content: 'https://scrubrs.flashsoft.eu/images/open-graph/scrubrs-icon.webp',
+                    content: 'https://scrubrs.flashsoft.eu/images/open-graph/open-graph-banner.webp',
                 },
             },
         ],
